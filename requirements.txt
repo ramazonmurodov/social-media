@@ -4,3 +4,6 @@ sqlalchemy
 pydantic
 python-multipart
 jinja2
+python-dotenv
+python-jose
+sqladmin
